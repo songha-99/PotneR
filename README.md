@@ -48,11 +48,10 @@ Spring Boot Server ── MySQL / 성장 사진 저장소
 로봇 상단에는 2D LiDAR를 배치하고, 전면 화면에는 현재 상태를 표현했습니다. 급수 스테이션은 카메라와 위치 표식을 이용해 접근 경로와 정차 지점을 확인하도록 구성했습니다.
 
 <p align="center">
-  <img src="docs/images/hardware-design.png" width="48%" alt="PotneR 3D 프린팅 외관 및 부품 설계안">
-  <img src="docs/images/prototype-hardware.jpg" width="48%" alt="PotneR 프로토타입 내부 하드웨어">
+  <img src="docs/images/hardware-design.png" width="100%" alt="PotneR 3D 프린팅 외관 및 부품 설계안">
 </p>
 
-왼쪽은 센서, 배수 구조, 배터리와 전장 부품의 배치를 검토한 3D 프린팅 외관·부품 설계안이며, 오른쪽은 실제 제작 과정의 하드웨어 구성입니다.
+LiDAR, 상부 커버, 화면 브래킷, 배터리 트레이와 전장 부품의 배치를 검토한 PotneR 3D 프린팅 외관·부품 설계안입니다.
 
 ## 모바일 앱
 
