@@ -42,8 +42,12 @@ Spring Boot Server ── MySQL / 성장 사진 저장소
   <img src="docs/images/watering-station.jpg" width="48%" alt="PotneR 급수 스테이션 프로토타입">
 </p>
 
-- [스테이션 이동·정밀 주차·급수 시연 영상](docs/images/station-docking-demo.mp4)
-- [프로토타입 전면 동작 영상](docs/images/prototype-overview.mp4)
+<p align="center">
+  <img src="docs/images/station-docking-demo.gif" width="300" alt="스테이션 이동, 정밀 주차와 급수 시연">
+  <img src="docs/images/prototype-overview.gif" width="300" alt="PotneR 프로토타입 전면 동작">
+</p>
+
+왼쪽은 스테이션 이동부터 정밀 주차와 급수까지의 전체 시연을 3배속으로 재생하며, 오른쪽은 프로토타입의 전면 동작을 보여 줍니다.
 
 로봇 상단에는 2D LiDAR를 배치하고, 전면 화면에는 현재 상태를 표현했습니다. 급수 스테이션은 카메라와 위치 표식을 이용해 접근 경로와 정차 지점을 확인하도록 구성했습니다.
 
